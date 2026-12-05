@@ -25,7 +25,7 @@ A community localization add-on for Project Azoth on **New World 1.400**. It bui
 **Requirements:** a working Project Azoth client on New World 1.400 with **Russian** available as a text language. Prepare the game through Azoth Launcher first. [Azoth Launcher downloads](https://github.com/KyzaBOY/azoth-launcher-releases/releases)
 
 1. Fully exit New World and extract `Install-Azoth-Russian.bat` from the ZIP. [Download the BAT installer](https://github.com/ColdVision/project-azoth-better-russian/releases/download/v1.1.0/Azoth-RU-Mixed-1.400-v1.1.0-BAT.zip)
-2. Put the BAT at `F:\Azoth\New World 1.400\Install-Azoth-Russian.bat`. If the game is installed elsewhere, put the BAT in your client directory alongside the `assets` folder.
+2. Put the BAT in your Azoth client folder alongside the `assets` folder. An example full path is `F:\Azoth\New World 1.400\Install-Azoth-Russian.bat`. The installer locates `assets` relative to the BAT.
 3. Double-click `Install-Azoth-Russian.bat` and wait for confirmation. It installs the localization and Nimbus Cyrillic fonts, and backs up any previous copies in an `Azoth-Russian-backup-*` folder next to `assets`.
 4. Start the game through Azoth Launcher. In **Settings → Game → Text Language**, choose **Russian**.
 
@@ -43,7 +43,7 @@ Exit New World and move these two files outside the game folder. To restore a pr
 **Что понадобится.** Установленный через Azoth Launcher клиент Project Azoth на базе New World 1.400. В настройках игры должен быть доступен русский язык текста.
 
 1. Полностью закройте игру и извлеките `Install-Azoth-Russian.bat` из ZIP. [Скачать архив с BAT](https://github.com/ColdVision/project-azoth-better-russian/releases/download/v1.1.0/Azoth-RU-Mixed-1.400-v1.1.0-BAT.zip)
-2. Положите BAT по пути `F:\Azoth\New World 1.400\Install-Azoth-Russian.bat`. Если игра установлена в другом месте, положите BAT в папку своего клиента рядом с папкой `assets`.
+2. Положите BAT в папку своего клиента Azoth рядом с папкой `assets`. Пример полного пути — `F:\Azoth\New World 1.400\Install-Azoth-Russian.bat`. Установщик ищет `assets` рядом с BAT.
 3. Запустите `Install-Azoth-Russian.bat` двойным щелчком и дождитесь сообщения об установке. Он установит перевод и кириллицу Nimbus Sans. Если эти файлы уже стояли, их копии появятся в папке `Azoth-Russian-backup-*` рядом с `assets`.
 4. Запустите игру через Azoth Launcher и выберите **Настройки → Игра → Язык текста → Русский**.
 
