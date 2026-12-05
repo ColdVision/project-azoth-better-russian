@@ -4,6 +4,8 @@ A community localization add-on for Project Azoth on **New World 1.400**. It bui
 
 [Download the latest release](https://github.com/ColdVision/project-azoth-better-russian/releases/latest)
 
+[Инструкция по установке на русском](#установка-на-русском)
+
 ## What changes
 
 | English names | Russian text |
@@ -30,9 +32,23 @@ A community localization add-on for Project Azoth on **New World 1.400**. It bui
 
 Exit New World and move `zzz_azoth_mixed_localization.pak` out of `assets`. Restore your backup if you want to return to an earlier version of this add-on.
 
+## Установка на русском
+
+**Что понадобится.** Установленный через Azoth Launcher клиент Project Azoth на базе New World 1.400. В настройках игры должен быть доступен русский язык текста.
+
+1. Скачайте ZIP-архив в разделе [Релизы GitHub](https://github.com/ColdVision/project-azoth-better-russian/releases/latest).
+2. Полностью закройте игру и извлеките из архива файл `zzz_azoth_mixed_localization.pak`.
+3. Скопируйте его в папку `assets` игрового клиента, который запускает Azoth Launcher. Например, `AzothClient\assets`. Если там уже есть одноимённый файл, сохраните его копию за пределами папки `assets` перед заменой.
+4. Запустите игру через Azoth Launcher и выберите русский язык в меню **Настройки → Игра → Язык текста**.
+5. Откройте карточку оружия или журнал заданий. Например, в карточке **Double-Bladed Axe** название и редкость должны быть на английском, а описание — на русском.
+
+**Как удалить перевод.** Закройте игру и переместите `zzz_azoth_mixed_localization.pak` из папки `assets`. Если вы сохранили предыдущую версию, верните её в эту папку.
+
+Изменения шрифтов в v1.0.0 не входят. Архив содержит пакет локализации и инструкцию.
+
 ## Compatibility and feedback
 
-The release is a text-only PAK built for Azoth’s New World 1.400 client. After a client update, confirm that this version still matches your installation.
+The release contains a text-only PAK built for Azoth’s New World 1.400 client. Font changes are separate from this release. After a client update, confirm that this version still matches your installation.
 
 When reporting a translation issue, include a screenshot, the client version, and where the text appears. For server or launcher help, use the Project Azoth community.
 
