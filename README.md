@@ -24,13 +24,13 @@ A community localization add-on for Project Azoth on **New World 1.400**. It bui
 
 1. Download the ZIP from [GitHub Releases](https://github.com/ColdVision/project-azoth-better-russian/releases/latest).
 2. Fully exit New World and extract `zzz_azoth_mixed_localization.pak` from the ZIP.
-3. Copy that PAK into the `assets` folder of the game client Azoth Launcher starts. For example, if your client folder is `AzothClient`, use `AzothClient\assets`. If you already have a PAK with that name, back up the old copy outside `assets` before replacing it.
+3. Copy the PAK to `F:\Azoth\New World 1.400\assets\zzz_azoth_mixed_localization.pak`. If your client is installed elsewhere, replace `F:\Azoth\New World 1.400` with the full path to your client. Back up any existing copy outside the game folder before replacing it.
 4. Start the game through Azoth Launcher. In **Settings → Game → Text Language**, choose **Russian**.
 5. Open a weapon tooltip or the quest journal. For example, **Double-Bladed Axe** should have an English name and rarity with a Russian description.
 
 ## Remove or roll back
 
-Exit New World and move `zzz_azoth_mixed_localization.pak` out of `assets`. Restore your backup if you want to return to an earlier version of this add-on.
+Exit New World and move the PAK from the full path in step 3 to a location outside the game folder. Restore your backup if you want to return to an earlier version of this add-on.
 
 ## Установка на русском
 
@@ -38,11 +38,11 @@ Exit New World and move `zzz_azoth_mixed_localization.pak` out of `assets`. Rest
 
 1. Скачайте ZIP-архив в разделе [Релизы GitHub](https://github.com/ColdVision/project-azoth-better-russian/releases/latest).
 2. Полностью закройте игру и извлеките из архива файл `zzz_azoth_mixed_localization.pak`.
-3. Скопируйте его в папку `assets` игрового клиента, который запускает Azoth Launcher. Например, `AzothClient\assets`. Если там уже есть одноимённый файл, сохраните его копию за пределами папки `assets` перед заменой.
+3. Скопируйте файл по пути `F:\Azoth\New World 1.400\assets\zzz_azoth_mixed_localization.pak`. Если клиент установлен в другом месте, замените `F:\Azoth\New World 1.400` на полный путь к своему клиенту. Если файл уже существует, перед заменой сохраните его копию за пределами папки игры.
 4. Запустите игру через Azoth Launcher и выберите русский язык в меню **Настройки → Игра → Язык текста**.
 5. Откройте карточку оружия или журнал заданий. Например, в карточке **Double-Bladed Axe** название и редкость должны быть на английском, а описание — на русском.
 
-**Как удалить перевод.** Закройте игру и переместите `zzz_azoth_mixed_localization.pak` из папки `assets`. Если вы сохранили предыдущую версию, верните её в эту папку.
+**Как удалить перевод.** Закройте игру и переместите файл по полному пути из шага 3 за пределы папки игры. Если вы сохранили предыдущую версию, верните её по этому же пути.
 
 Изменения шрифтов в v1.0.0 не входят. Архив содержит пакет локализации и инструкцию.
 
